@@ -41,3 +41,5 @@ sgx_unwind/libunwind/autom4te.cache/*
 sgx_unwind/libunwind/configure
 sgx_unwind/libunwind/src/Makefile.in
 sgx_unwind/libunwind/m4/*
+config.bat
+node_modules
